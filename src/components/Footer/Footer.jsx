@@ -1,8 +1,6 @@
 import React, { useState } from "react";
 import "./Footer.css";
 
-import newsletterIcon from "../../assets/icons/newsletter-icon.png";
-
 const companyLinks = ["About Us", "Success Stories", "Partner Program", "Careers"];
 const supportLinks = ["Contact Support", "Privacy Policy", "Terms of Service", "Cookie Policy"];
 const legalLinks = ["Status", "Sitemap", "Security"];
@@ -29,8 +27,14 @@ const ChFooterSocialIcon = ({ name, className }) => {
       );
     case "send":
       return (
-        <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M3 11.5L21 3l-6.5 18-3.4-7.1L3 11.5z" />
+        <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M21 3L11 13M21 3l-6.5 18-3.5-8-8-3.5L21 3z"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
         </svg>
       );
     default:
@@ -123,7 +127,7 @@ const Footer = () => {
                 className={newsletterError ? "ch-newsletter-input-error" : ""}
               />
               <button type="submit" className="ch-newsletter-submit" aria-label="Subscribe">
-                <img src={newsletterIcon} alt="" className="ch-newsletter-submit-icon" />
+                <ChFooterSocialIcon name="send" className="ch-newsletter-submit-icon" />
               </button>
             </div>
             {newsletterError && <span className="ch-newsletter-error-text">{newsletterError}</span>}

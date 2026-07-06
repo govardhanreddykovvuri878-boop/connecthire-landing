@@ -1,5 +1,5 @@
 .ch-hero{
-  background:radial-gradient(120% 100% at 80% 0%, #f3ecff 0%, #ffffff 55%);
+  background:radial-gradient(55% 90% at 8% 0%, #e4d4fb 0%, #f6f1fd 35%, #ffffff 65%);
   padding:64px 0 56px;
   font-family:"Inter",sans-serif;
   box-sizing:border-box;
@@ -46,12 +46,15 @@
   font-size:46px;
   line-height:54px;
   font-weight:700;
-  color:#1e1b39;
+  color:#4c2f85;
   margin-bottom:20px;
 }
 
 .ch-hero-title-accent{
-  color:#7c3aed;
+  background:linear-gradient(90deg,#7c3aed,#c026d3);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
 }
 
 .ch-hero-description{
@@ -64,8 +67,9 @@
 
 .ch-hero-social-proof{
   display:flex;
+  flex-direction:column;
   align-items:center;
-  gap:14px;
+  gap:10px;
 }
 
 .ch-hero-avatar-stack{
@@ -96,7 +100,13 @@
 }
 
 .ch-hero-avatar-chip-accent{
-  background:#7c3aed;
+  background:#3b6fe0;
+  color:#ffffff;
+}
+
+.ch-hero-avatar-chip-icon{
+  width:16px;
+  height:16px;
 }
 
 .ch-hero-avatar-chip-count{
@@ -119,7 +129,6 @@
   height:auto;
   display:block;
 }
-
 
 @media (max-width: 960px){
   .ch-hero-inner{

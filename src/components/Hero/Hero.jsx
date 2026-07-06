@@ -4,10 +4,19 @@ import "./Hero.css";
 import heroIllustration from "../../assets/images/hero-illustration.png";
 import avatar from "../../assets/images/avatar.png";
 
+const HeroPersonIcon = ({ className }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <circle cx="12" cy="8" r="4" />
+    <path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+  </svg>
+);
+
 const HeroAvatarStack = () => (
   <div className="ch-hero-avatar-stack">
     <img src={avatar} alt="" className="ch-hero-avatar-chip ch-hero-avatar-chip-photo" />
-    <span className="ch-hero-avatar-chip ch-hero-avatar-chip-accent" />
+    <span className="ch-hero-avatar-chip ch-hero-avatar-chip-accent">
+      <HeroPersonIcon className="ch-hero-avatar-chip-icon" />
+    </span>
     <span className="ch-hero-avatar-chip ch-hero-avatar-chip-count">+5k</span>
   </div>
 );
