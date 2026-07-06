@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');
+
+.ch-app *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Inter",sans-serif;
+}
+
+.ch-app{
+  width:100%;
+  overflow-x:hidden;
+  background:#ffffff;
+  color:#1e1b39;
+}
+
+.ch-app a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.ch-app ul{
+  list-style:none;
+}
